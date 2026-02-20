@@ -14,6 +14,7 @@ import { pageItemGroupToolDefinitions as rawPageItemGroupToolDefinitions } from 
 import { masterSpreadToolDefinitions as rawMasterSpreadToolDefinitions } from './toolDefinitionsMasterSpread.js';
 import { spreadToolDefinitions as rawSpreadToolDefinitions } from './toolDefinitionsSpread.js';
 import { layerToolDefinitions as rawLayerToolDefinitions } from './toolDefinitionsLayer.js';
+import { xliffToolDefinitions as rawXliffToolDefinitions } from './toolDefinitionsXliff.js';
 
 // Normalize schemas to comply with JSON Schema 2020-12 strictness
 function normalizeSchema(schema) {
@@ -87,6 +88,7 @@ export const pageItemGroupToolDefinitions = rawPageItemGroupToolDefinitions.map(
 export const masterSpreadToolDefinitions = rawMasterSpreadToolDefinitions.map(normalizeToolDefinition);
 export const spreadToolDefinitions = rawSpreadToolDefinitions.map(normalizeToolDefinition);
 export const layerToolDefinitions = rawLayerToolDefinitions.map(normalizeToolDefinition);
+export const xliffToolDefinitions = rawXliffToolDefinitions.map(normalizeToolDefinition);
 
 // Combine all tool definitions into a single array
 export const allToolDefinitions = [
@@ -101,6 +103,7 @@ export const allToolDefinitions = [
     ...masterSpreadToolDefinitions,
     ...spreadToolDefinitions,
     ...layerToolDefinitions,
+    ...xliffToolDefinitions,
 ];
 
 // Named exports already declared above

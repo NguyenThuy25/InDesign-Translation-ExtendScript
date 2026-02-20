@@ -28,6 +28,7 @@ export { ExportHandlers } from './exportHandlers.js';
 // System and Utility
 export { UtilityHandlers } from './utilityHandlers.js';
 export { HelpHandlers } from './helpHandlers.js';
+export { XliffHandlers } from './xliffHandler.js';
 
 // Presentation
 export { PresentationHandlers } from './presentationHandlers.js';

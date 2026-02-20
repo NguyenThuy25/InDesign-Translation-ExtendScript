@@ -20,7 +20,8 @@ import {
     StyleHandlers,
     TextHandlers,
     UtilityHandlers,
-    PresentationHandlers
+    PresentationHandlers,
+    XliffHandlers
 } from '../handlers/index.js';
 import { formatResponse, formatErrorResponse } from '../utils/stringUtils.js';
 
@@ -257,6 +258,11 @@ export class InDesignMCPServer {
 
             // Help System
             case 'help': return await HelpHandlers.getHelp(args);
+
+            // XLIFF Processing
+            case 'process_xliff': return await XliffHandlers.processXliff(args);
+            case 'process_xliff_with_tags': return await XliffHandlers.processXliffWithTags(args);
+            case 'reflect_xliff_into_InDesign': return await XliffHandlers.reflectXliffIntoInDesign(args);
 
             // Add more handlers as we create them
             default:
